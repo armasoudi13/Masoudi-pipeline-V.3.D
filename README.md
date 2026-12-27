@@ -1,6 +1,9 @@
 # Masoudi-Pipeline V.3.D
 Windows research build. The haploid caller has passed a synthetic fixture only. Do not interpret the example thresholds as validated ONT recommendations.
 
+*I KNOW INSTALLATION IS A little HARD BUT YOU CAN GMAIL ME AND I WILL GUIDE YOU TO INSTALL AND ENJOY THE ANALYSIS😂💕*
+Alireza.masoudi133@gmail.com
+
 ## Run on this workstation
 Start.cmd also checks the local installation if a saved Windows tool folder is incomplete. The log shows the effective folder.
 With Start.cmd, a blank toolRoot automatically selects the project's .tools\linux directory when Minimap2 is present. For an installed copy, select D:\masoudi-pipeline\.tools\linux explicitly and click Check tools.
