@@ -1,0 +1,23 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.masoudi</groupId><artifactId>pipeline</artifactId><version>3.D</version>
+  <properties>
+    <maven.compiler.release>21</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+  <dependencies>
+    <dependency><groupId>org.openjfx</groupId><artifactId>javafx-controls</artifactId><version>21.0.6</version></dependency>
+    <dependency><groupId>com.google.code.gson</groupId><artifactId>gson</artifactId><version>2.12.1</version></dependency>
+  </dependencies>
+  <build><plugins>
+    <plugin><artifactId>maven-compiler-plugin</artifactId><version>3.13.0</version></plugin>
+    <plugin><artifactId>maven-dependency-plugin</artifactId><version>3.8.1</version>
+      <executions><execution><phase>package</phase><goals><goal>copy-dependencies</goal></goals>
+      <configuration><outputDirectory>target/app</outputDirectory></configuration></execution></executions>
+    </plugin>
+    <plugin><artifactId>maven-jar-plugin</artifactId><version>3.4.2</version>
+      <configuration><outputDirectory>target/app</outputDirectory>
+      <archive><manifest><mainClass>org.masoudi.Launcher</mainClass><addClasspath>true</addClasspath></manifest></archive></configuration>
+    </plugin>
+  </plugins></build>
+</project>
